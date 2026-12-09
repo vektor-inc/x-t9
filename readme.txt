@@ -1,7 +1,7 @@
 === X-T9 ===
 Contributors: kurudrive,vektor-inc,una9,sysbird,mtdkei,yukinobu
-Tested up to: 7.0
-Requires PHP: 7.4
+Tested up to: 7.2
+Requires PHP: 8.2
 Stable tag: 1.42.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
