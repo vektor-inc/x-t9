@@ -2,7 +2,7 @@
 Contributors: kurudrive,vektor-inc,una9,sysbird,mtdkei,yukinobu
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.42.3
+Stable tag: 1.43.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,6 +12,9 @@ The X-T9 is designed on the premise of full site editing function, and the user 
 GitHub : https://github.com/vektor-inc/x-t9
 
 == Changelog ==
+
+= 1.43.0 =
+[ Spec Change ] Updated the PHP version requirement to 8.2 or higher and tested up to WordPress 7.2 (Requires PHP: 7.4 → 8.2, Tested up to: 7.0 → 7.2)
 
 = 1.42.3 =
 [ Design Bug Fix ][ WooCommerce ] Fixed the product image zoom overlay (PhotoSwipe) appearing behind the fixed header, which made its close button unclickable
