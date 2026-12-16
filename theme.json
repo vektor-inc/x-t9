@@ -469,6 +469,20 @@
 					}
 				}
 			},
+			"core/separator": {
+				"variations": {
+					"wide": {
+						"border": {
+							"bottom": {
+								"width": "1px"
+							}
+						},
+						"color": {
+							"text": "var(--wp--preset--color--border-normal)"
+						}
+					}
+				}
+			},
 			"core/post-terms": {
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--small)",
