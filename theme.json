@@ -176,6 +176,13 @@
 			"textColumns": true,
 			"writingMode": true,
 			"defaultFontSizes": false,
+			"textShadowPresets": [
+				{
+					"name": "Readability",
+					"slug": "readability",
+					"textShadow": "0 0 0.15em oklch(from currentColor calc((0.6 - l) * 1000) 0 0 / 0.2), 0 0 0.2em oklch(from currentColor calc((0.6 - l) * 1000) 0 0 / 0.2), 0 0 0.3em oklch(from currentColor calc((0.6 - l) * 1000) 0 0 / 0.2)"
+				}
+			],
 			"fontFamilies": [
 				{
 					"slug": "system-font",

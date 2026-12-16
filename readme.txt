@@ -13,6 +13,8 @@ GitHub : https://github.com/vektor-inc/x-t9
 
 == Changelog ==
 
+[ New Feature ] Added a text shadow preset ( Readability ) that keeps text legible over photos by automatically using a white or black shadow depending on the text color (WordPress 7.2 or later)
+
 = 1.43.0 =
 [ Spec Change ] Updated the PHP version requirement to 8.2 or higher and tested up to WordPress 7.2 (Requires PHP: 7.4 → 8.2, Tested up to: 7.0 → 7.2)
 
